@@ -1,0 +1,51 @@
+/* Grid layout for all cards */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+  padding: 32px;
+}
+
+/* Single card */
+.product-card {
+  border: 1px solid #333;
+  border-radius: 12px;     /* curved corners */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;         /* keeps image corners curved */
+  width: 250px;
+}
+
+/* Image */
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;        /* fills box without stretching */
+}
+
+/* Info section */
+.product-info {
+  padding: 16px;
+}
+
+.Product-title {
+  font-size: 16px;
+}
+
+.Product-price {
+  color: #2ecc71;               /* pick a color for price */
+  font-weight: bold;
+}
+
+.loading {
+  font-size: 18px;
+  color: #3498db;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.error {
+  font-size: 18px;
+  color: #e74c3c;               /* pick a color for error text */
+}
